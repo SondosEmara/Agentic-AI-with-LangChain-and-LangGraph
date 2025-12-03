@@ -1,0 +1,16 @@
+
+Bussiness Discription Use Case "Find Apartment".
+Goal:: Help customer find apartments that match their requirements.
+    Provide an automated, intelligent apartment search service that matches client requirements with available listings in real time, improving customer satisfaction and reducing manual work for agents.
+
+
+
+Normal verbal customer support questions::
+    -Which location(s) are you considering for your apartment?
+    -Which city do you want to live in?
+    -Define Your Budget
+    - Choose Your Apartment Type
+    - Define Your Priorities / Must‑Haves
+    - Recommended areas in for you.
+
+
