@@ -14,3 +14,29 @@ Normal verbal customer support questions::
     - Recommended areas in for you.
 
 
+
+-----------------------------------
+Simple Chat::Customer Service Representative (CSR)
+Role:
+
+Client: “Hi, is apartment #203 still available?”
+CSR: “Yes, it is. It’s a 2-bedroom apartment with 2 bathrooms, 1,200 sq ft, unfurnished, with parking included. Would you like to schedule a viewing?”
+
+Client: “How much is the rent, and do you require a deposit?”
+CSR: “The rent is $1,500/month, and we require a one-month security deposit.”
+
+Client: “Can I schedule a viewing this weekend?”
+CSR: “Absolutely! We have slots available on Saturday at 10 AM or 2 PM, and Sunday at 11 AM. Which time works best for you?”
+
+Client: “Saturday at 10 AM works.”
+CSR: “Great! I’ve scheduled your viewing for Saturday at 10 AM. Our agent will meet you at the property entrance. Could I have your full name and contact number to confirm?”
+
+Client: “Sure, it’s Sarah Johnson, 555-123-4567.”
+CSR: “Thank you, Sarah. Your viewing is confirmed. If you have any questions before then, feel free to call or email us.”
+
+Client: “One more thing, are pets allowed in this apartment?”
+CSR: “Yes, pets are allowed. There is a small pet deposit, and we can provide the pet policy details during your visit.”
+
+Client: “Perfect, thanks!”
+CSR: “You’re welcome! We look forward to seeing you on Saturday at 10 AM.”
+
